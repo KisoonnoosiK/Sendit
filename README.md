@@ -2,9 +2,7 @@
 
 By Kisoon.
 
-(Formerly "Ender Storage". Delete the old `EnderStorage.dll` from your Mods folder; existing links carry over automatically.)
-
-Link rack A to rack B. Anything that goes into A is moved into B, at any property, about once a second.
+This initially was an attempt to recreate enderchests, however it was simpler to make this to avoid locks with handlers
 
 ## Use
 1. Open the rack you want to send FROM (E) and press **F8** while it's open.
