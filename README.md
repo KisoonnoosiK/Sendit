@@ -37,3 +37,7 @@ of the License, or (at your option) any later version. See [LICENSE](LICENSE).
 
 Schedule I, MelonLoader and the game's assemblies are not part of this project and are not
 included in this repository.
+
+**A.I Disclosure** 
+
+I didnt write this mod, i prompted claude to make it for me.
